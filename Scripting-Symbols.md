@@ -1,5 +1,3 @@
-## Scripting Symbols
-
 Sacados uses **Scripting Symbols**, so that you can exclude some part of the code for certain builds.
 
 This can be useful if, for example you don't want your players to see the **server** code (Can avoid cheating..).
