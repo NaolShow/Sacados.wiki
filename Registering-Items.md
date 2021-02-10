@@ -1,5 +1,3 @@
-## Registering Items
-
 Sacados uses an **Item Register** system, this is used so that we can keep track of the Items through the network (with their IDs) without sending all the Items "immutable" data.
 
 The Items are in fact **Scriptable Objects**, this is useful because you can edit your **Items** directly in the **Editor**.
