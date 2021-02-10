@@ -35,6 +35,12 @@ private void Start() {
 }
 ```
 
+#### Create Items in the editor
+
+Just do a right click in a project folder in the editor, then go in **Create** > **Sacados** and finally click on **Item**. Change it's name and then edit it in the inspector.
+
+![](https://raw.githubusercontent.com/NaolShow/Sacados/main/Documentation/Create%20Item.jpg)
+
 ### At Runtime
 
 You can also create and register Items at **runtime**.
